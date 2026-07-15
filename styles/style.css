@@ -20,6 +20,34 @@
   color: #292929;
 }
 
+.nav__burger {
+  position: relative;
+  display: none;
+}
+
+.nav__burger::before {
+  top: -10px;
+  left: 0;
+}
+
+.nav__burger::after {
+  bottom: -10px;
+  left: 0;
+}
+
+.nav__burger, .nav__burger::before, .nav__burger::after {
+    width: 28px;
+    height: 2px;
+    background: #6b7280;
+    border-radius: 1px;
+}
+
+.nav__burger::before, .nav__burger::after {
+  display: block;
+  content: '';
+  position: absolute;
+}
+
 /* .header__buttons {
   font-family: var(--font-family);
   font-weight: 400;

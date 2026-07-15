@@ -1,0 +1,64 @@
+@media (max-width: 985px) {
+    /* HEADER */
+    .header__content {
+        justify-content: flex-start;
+        gap: 20px;
+    }
+    .nav__burger {
+        display: block;
+    }
+    .header__logo-container {
+        flex: 1;
+    }
+    .nav__list {
+        display: none;
+    }
+    .header__nav {
+        order: 1;
+    }
+
+    /* HOW IT WORKS */
+
+    .how-it-works__main {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    /* STORY */
+
+    .story__desc {
+        margin: 16px 0 26px;
+        
+    }
+
+    .story__content {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 30px;
+    }
+
+    .story__video-container {
+        width: 100%;
+        height: auto;
+    }
+
+    /* OUR PRODUCT */
+
+    .our-product__content {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .our-product__card-container, .our-product__offer {
+        flex: none;
+    }
+
+    .our-product__card {
+        min-width: 367px;
+        position: absolute;
+        left: 90%;
+        bottom: -50px;
+    }
+}
+
+/* * > p > .class > # */
